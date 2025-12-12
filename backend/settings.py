@@ -40,6 +40,7 @@ INSTALLED_APPS = [
     'rest_framework',
     'core',
     'api',
+    'ml_module.apps.MlModuleConfig',
     
 ]
 REST_FRAMEWORK = {
@@ -86,7 +87,7 @@ DATABASES = {
         'ENGINE': 'django.db.backends.postgresql',
         'NAME':'agriculture_db',
         'USER':'postgres',
-        'PASSWORD':'motdepasse',
+        'PASSWORD':'emna123',
         'HOST':'localhost',
         'PORT':'5432',  
     }
